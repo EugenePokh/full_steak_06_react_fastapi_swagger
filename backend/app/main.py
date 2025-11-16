@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.routers import dashboard
 
-app = FastAPI(title="Azot Price Portal API")
+app = FastAPI(title="Full Stack Application Backend API")
 
 # CORS
 app.add_middleware(
