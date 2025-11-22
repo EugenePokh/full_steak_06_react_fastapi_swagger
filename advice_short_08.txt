@@ -1,0 +1,12 @@
+Занятие 8
+FastAPI
+5.2. Эндпойнты (SWAGGER)
+http://localhost:8000/docs
+
+7. React
+7.1. Установка зависимостей
+npm install react react-dom
+
+7.2. Запуск
+npm run dev
+Остановка Ctrl + C
